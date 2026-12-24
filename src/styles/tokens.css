@@ -1,0 +1,64 @@
+/*
+ * Hurghada Calling — Design System Tokens (60 / 30 / 10 Rule)
+ * ------------------------------------------------------------
+ * Aligned directly to src/assets/logo.jpg:
+ *   60% Warm off-white surfaces  (#F6F3EC canvas / #FFFFFF cards)
+ *   30% Deep teal-navy           (#154153 primary dark & typography)
+ *   10% Muted gold main accent   (#C8963E) + subtle coral-orange (#D86A3B)
+ *
+ * Colors are stored as space-separated RGB channels so Tailwind
+ * opacity modifiers (e.g. bg-accent/15, bg-coral/10, border-navy/10)
+ * work automatically.
+ */
+
+:root {
+  /* 60% — Warm off-white & crisp card surfaces */
+  --color-canvas-rgb: 246 243 236;        /* #F6F3EC warm off-white */
+  --color-surface-rgb: 255 255 255;       /* #FFFFFF crisp card surface */
+  --color-surface-muted-rgb: 237 232 221; /* #EDE8DD subtle warm tint */
+
+  /* 30% — Deep teal-navy (aligned to logo) */
+  --color-navy-rgb: 21 65 83;             /* #154153 */
+  --color-navy-deep-rgb: 14 47 61;        /* #0E2F3D hover/active */
+  --color-navy-soft-rgb: 36 89 111;       /* #24596F secondary */
+
+  /* Harmonized neutral text */
+  --color-ink-muted-rgb: 70 91 101;       /* #465B65 body copy */
+  --color-ink-subtle-rgb: 100 118 128;    /* #647680 metadata */
+
+  /* 10% (primary accent) — Muted gold */
+  --color-accent-rgb: 200 150 62;         /* #C8963E */
+  --color-accent-hover-rgb: 173 126 44;   /* #AD7E2C */
+  --color-accent-soft-rgb: 249 242 226;   /* #F9F2E2 */
+
+  /* Subtle secondary highlight — Coral-orange (used sparingly) */
+  --color-coral-rgb: 216 106 59;          /* #D86A3B */
+  --color-coral-hover-rgb: 192 88 43;     /* #C0582B */
+  --color-coral-soft-rgb: 252 240 234;    /* #FCF0EA */
+
+  /* Subtle warm borders */
+  --color-border-rgb: 226 221 211;        /* #E2DDD3 */
+  --color-border-strong-rgb: 206 199 186; /* #CEC7BA */
+
+  /* Hex convenience aliases */
+  --color-canvas: #F6F3EC;
+  --color-surface: #FFFFFF;
+  --color-navy: #154153;
+  --color-accent: #C8963E;
+  --color-coral: #D86A3B;
+  --color-border: #E2DDD3;
+
+  /* Layout & radii */
+  --container-max: 78rem;
+  --radius-card: 1rem;
+  --radius-control: 0.625rem;
+
+  /* Soft elevation tinted with deep teal-navy */
+  --shadow-soft: 0 1px 2px rgba(21, 65, 83, 0.04), 0 4px 12px rgba(21, 65, 83, 0.045);
+  --shadow-card: 0 1px 3px rgba(21, 65, 83, 0.05), 0 14px 36px -12px rgba(21, 65, 83, 0.11);
+  --shadow-elevated: 0 16px 36px -10px rgba(21, 65, 83, 0.16), 0 3px 8px rgba(21, 65, 83, 0.05);
+  --shadow-nav: 0 1px 0 rgba(226, 221, 211, 0.9), 0 8px 24px -18px rgba(21, 65, 83, 0.18);
+
+  /* Motion curve */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
